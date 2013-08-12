@@ -1,3 +1,3 @@
 Welcome to the usus-plugins wiki!
 
-[[Releasing]]
+- [[Releasing]]: How to release Usus.
