@@ -9,4 +9,5 @@
 2. In the repository root directory, execute `mvn clean install`.  
    If some tests fail when run in Maven that work in Eclipse, blame Maven Tycho and run `mvn clean install -DskipTests`.
 3. Change into `org.projectusus.updatesite` and execute `ant merge`.
-4. Change into `svn` and execute `svn commit -m "Release X.Y.Z"` (replace `X.Y.Z` with the real version number).
+4. Change into `svn` and execute `svn status`.
+5. If everything looks good (i.e. plugins and features with the correct version number have been added), execute `svn commit -m "Release X.Y.Z"` (replace `X.Y.Z` with the real version number).
