@@ -11,5 +11,6 @@
 3. Change into `org.projectusus.updatesite` and execute `ant merge`.
 4. Change into `svn` and execute `svn status`.
 5. If everything looks good (i.e. plugins and features with the correct version number have been added), execute `svn commit -m "Release A.B.C"` (replace `A.B.C` with the real version number).
-6. Decide which version number the next release should have. Normally this is simply done by incrementing the last part of the version number by one.
+6. Decide which version number the next release should have.  
+   Normally, this is simply done by incrementing the last part of the version number by one.
 7. Go back to `org.projectusus.updatesite` and run `ant increment-versions -Dnew.version=A.B.D` (replace `A.B.D` with the number of the next version you are going to work on).
