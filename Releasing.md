@@ -6,7 +6,8 @@
 ### Steps
 1. Determine the version number to release.  
    You can look at the parent POM if you are unsure. If it says `0.7.3-SNAPSHOT` the version number will most likely be `0.7.3`.
-2. Create and push a git tag for the version, name it `vA.B.C` (replace `A.B.C` with the real version number).
+2. Create and push a git tag for the version, name it `vA.B.C` (replace `A.B.C` with the real version number): 
+   `git tag -a vA.B.C -m "tag vA.B.C"`
 3. In the repository root directory, execute `mvn clean install`.  
    If some tests fail when run in Maven that work in Eclipse, blame Maven Tycho and run `mvn clean install -DskipTests`.
 4. Change into `org.projectusus.updatesite` and execute `ant merge`.
