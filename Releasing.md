@@ -13,6 +13,7 @@
 4. Change into `org.projectusus.updatesite` and execute `ant merge`.
 5. Change into `org.projectusus.updatesite/svn` and execute `svn status`.
 6. If everything looks good (i.e. plugins and features with the correct version number have been added), execute `svn commit -m "Release A.B.C"` (replace `A.B.C` with the real version number).
+   (login: same as google account, password: see https://code.google.com/hosting/settings)
 7. Decide which version number the next release should have.  
    Normally, this is simply done by incrementing the last part of the version number by one.
 8. Go back to `org.projectusus.updatesite` and run `ant increment-versions -Dnew.version=A.B.D` (replace `A.B.D` with the number of the next version you are going to work on).
