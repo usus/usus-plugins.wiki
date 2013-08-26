@@ -2,6 +2,7 @@
 - Maven 3
 - Ant 1.8.2
 - Subversion 1.6
+- Git
 
 ### Steps
 0. Check the Release Notes (in `org.projectusus.documentation/Release Notes`). Complete them if required. Commit & push.
