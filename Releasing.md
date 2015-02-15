@@ -8,7 +8,7 @@
 
 #### Document the release
 
-1. Check the Release Notes (in `org.projectusus.documentation/Release Notes`). Complete them if required. Commit & push.
+1. Check and complete the Release Notes (in `org.projectusus.documentation/Release Notes`). Commit & push.
 1. Determine the version number to release.  
    You can look at the parent POM if you are unsure. If it says `0.7.3-SNAPSHOT` the version number will most likely be `0.7.3`.
 1. Create and push a git tag for the version, name it `vA.B.C` (replace `A.B.C` with the real version number): 
