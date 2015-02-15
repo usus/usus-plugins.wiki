@@ -6,7 +6,7 @@
 
 ### Steps
 
-#### Document new release
+#### Document the release
 
 1. Check the Release Notes (in `org.projectusus.documentation/Release Notes`). Complete them if required. Commit & push.
 1. Determine the version number to release.  
