@@ -30,14 +30,14 @@
 1. Create a new [release on GitHub](https://github.com/usus/usus-plugins/releases) for the previously created tag.
 1. Upload `org.projectusus.updatesite-latest-A.B.C.zip`.
 
-#### Spread the word
-
-1. Update the version in the [Eclipse Marketplace](https://marketplace.eclipse.org/content/project-usus).
-1. Send a tweet!
-
 #### Prepare for next release
 1. Decide which version number the next release should have.  
    Normally, this is simply done by incrementing the last part of the version number by one.
 1. Go back to `org.projectusus.updatesite` and run `ant increment-versions -Dnew.version=A.B.D` (replace `A.B.D` with the number of the next version you are going to work on).
 1. Commit and push the changed files to git: `git commit -a -m "Release A.B.C"; git push origin master` 
+
+#### Spread the word
+
+1. Update the version in the [Eclipse Marketplace](https://marketplace.eclipse.org/content/project-usus).
+1. Send a tweet!
 1. Celebrate!
