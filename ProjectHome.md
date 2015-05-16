@@ -6,7 +6,7 @@ The goal of this project is to provide Eclipse Plug-Ins that help to integrate c
 
 ## Installation ##
 
-Read more about the [[Features]] (with Screenshots), complete [[Articles]] (in German), or simply **[[download and install|InstallationInstructions]]**.
+Read more about the *Features* (below), complete *[[Articles]]* (in German), or simply **[[download and install|InstallationInstructions]]**.
 
 <a href="https://github.com/usus/usus-plugins/wiki/CodeProportions"><img width="310" src="https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/promo/cockpit-promo.png"></a>
 <a href="https://github.com/usus/usus-plugins/wiki/CodeProportions"><img width="310" src="https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/promo/hotspots-promo.png"></a>
