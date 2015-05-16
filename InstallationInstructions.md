@@ -22,10 +22,3 @@ A picture is worth a thousand words:
 
   * Eclipse 3.4 or higher
   * Graphical Editing Framework Zest Visualization Toolkit (is found automatically from pre-configured Eclipse Release Update Site)
-
-# Release Notes #
-
-  * [Release Notes for version 0.7.1](https://github.com/usus/usus-plugins/blob/master/org.projectusus.documentation/Release%20Notes/ReleaseNotes_0.7.1.md)
-  * [Release Notes for version 0.7.0](https://github.com/usus/usus-plugins/blob/master/org.projectusus.documentation/Release%20Notes/ReleaseNotes_0.7.0.md)
-  * [Release Notes for version 0.6.4](https://github.com/usus/usus-plugins/blob/master/org.projectusus.documentation/Release%20Notes/ReleaseNotes_0.6.4.md)
-  * [Release Notes for version 0.6.3](https://github.com/usus/usus-plugins/blob/master/org.projectusus.documentation/Release%20Notes/ReleaseNotes_0.6.3.md)
