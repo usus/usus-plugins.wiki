@@ -1,7 +1,5 @@
 ## Prerequisites
 - Maven 3
-- Ant 1.8.2
-- Subversion 1.6
 - Git
 
 ## Steps
