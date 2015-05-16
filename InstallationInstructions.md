@@ -18,7 +18,7 @@ A picture is worth a thousand words:
 ![![](https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/updateManager_small.png)](https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/updateManager.png)
 
 
-# Requirements #
+## Requirements #
 
   * Eclipse 3.4 or higher
   * Graphical Editing Framework Zest Visualization Toolkit (is found automatically from pre-configured Eclipse Release Update Site)
