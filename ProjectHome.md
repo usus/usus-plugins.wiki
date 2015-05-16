@@ -1,4 +1,4 @@
-## Usus <font color='gray'>[ˈuːzʊs]</font>
+## Usus [ˈuːzʊs]
 
 Common coding and design practices in software projects are a good thing. To support them, there is a number of helpful tools around, such as static code analyzers, test coverage tools, code formatters and so on.
 
