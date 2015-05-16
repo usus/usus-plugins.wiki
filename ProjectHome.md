@@ -9,15 +9,11 @@ The goal of this project is to provide Eclipse Plug-Ins that help to integrate c
 Read more about the [[Features]] (with Screenshots), complete [[Articles]] (in German), or simply **[[download and install|InstallationInstructions]]**.
 
 <img width="310" src="https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/promo/cockpit-promo.png">
-<img width="310" src="https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/promo/cockpit-promo.png">
-<img width="310" src="https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/promo/cockpit-promo.png">
-
-![![](https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/promo/cockpit-promo-small.png)](https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/promo/cockpit-promo.png)
-![![](https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/promo/hotspots-promo-small.png)](https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/promo/hotspots-promo.png)
-![![](https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/promo/class-graph-promo-small.png)](https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/promo/class-graph-promo.png)
-![![](https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/promo/presenter-promo-small.png)](https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/promo/presenter-promo.png)
-![![](https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/promo/alltestssuite-promo-small.png)](https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/promo/alltestssuite-promo.png)
-![![](https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/promo/copy-project-settings-promo-small.png)](https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/promo/copy-project-settings-promo.png)
+<img width="310" src="https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/promo/hotspots-promo.png">
+<img width="310" src="https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/promo/class-graph-promo.png">
+<img width="310" src="https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/promo/presenter-promo.png">
+<img width="310" src="https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/promo/alltestssuite-promo.png">
+<img width="310" src="https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/promo/copy-project-settings-promo.png">
 
 ## Further Information ##
 
