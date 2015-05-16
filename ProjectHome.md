@@ -23,6 +23,9 @@ If you want to stay in contact with Project Usus, you can follow it on [Twitter]
 
 Feel free to ask either at our [Google Group](https://groups.google.com/forum/#!forum/projectusus) or using [Twitter](http://twitter.com/projectusus).
 
+
+---
+
 <a href='http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=1089' title='Drag to your running Eclipse workspace to install Project Usus'><img src='https://marketplace.eclipse.org/sites/all/themes/solstice/_themes/solstice_marketplace/public/images/btn-install.png' alt='Drag to your running Eclipse workspace to install Project Usus' /></a>
 
 <p>YourKit is kindly supporting open source projects with its full-featured Java Profiler.<br>
