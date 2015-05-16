@@ -18,10 +18,7 @@
 
 1. In the repository root directory, execute `mvn clean install`.  
    If some tests fail when run in Maven that work in Eclipse, blame Maven Tycho and run `mvn clean install -DskipTests`.
-1. Change into `org.projectusus.updatesite` and execute `ant merge`.
-1. Change into `org.projectusus.updatesite/svn` and execute `svn status`. If your Subversion client is newer than the one used by Ant run `svn upgrade` to upgrade the working copy and then call `svn status`.
-1. If everything looks good (i.e. plugins and features with the correct version number have been added), execute `svn commit -m "Release A.B.C"` (replace `A.B.C` with the real version number).
-   (login: same as google account, password: see https://code.google.com/hosting/settings)
+1. Change into `org.projectusus.updatesite` and execute `mvn clean deploy -Drelease.version=A.B.C` (replace `A.B.C` with the real version number).
 
 #### Ship release-only update site
 
