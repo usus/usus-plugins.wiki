@@ -8,5 +8,5 @@ Simply select a couple of projects in the Package Explorer and choose "Copy Sett
 
 # What does it look like? #
 
-![![](http://projectusus.googlecode.com/svn/wiki/img/copy-settings-menu-small.png)](http://projectusus.googlecode.com/svn/wiki/img/copy-settings-menu.png)
-![![](http://projectusus.googlecode.com/svn/wiki/img/copy-settings-wizard-small.png)](http://projectusus.googlecode.com/svn/wiki/img/copy-settings-wizard.png)
+![![](https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/copy-settings-menu-small.png)](https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/copy-settings-menu.png)
+![![](https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/copy-settings-wizard-small.png)](https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/copy-settings-wizard.png)

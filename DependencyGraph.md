@@ -10,8 +10,8 @@ TODO
 
 ## Packages with cyclic dependencies ##
 
-![http://projectusus.googlecode.com/svn/wiki/img/package-graph.png](http://projectusus.googlecode.com/svn/wiki/img/package-graph.png)
+![https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/package-graph.png](https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/package-graph.png)
 
 ## Class references between two packages ##
 
-![http://projectusus.googlecode.com/svn/wiki/img/class-graph.png](http://projectusus.googlecode.com/svn/wiki/img/class-graph.png)
+![https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/class-graph.png](https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/class-graph.png)

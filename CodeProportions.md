@@ -10,7 +10,7 @@ Best start from the Usus perspective (Window > Open Perspective > (Other) > Proj
 
 Below, you see the **Usus Cockpit** view.
 
-<img src='http://projectusus.googlecode.com/svn/wiki/img/mainPerspective.png' width='924' />
+<img src='https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/mainPerspective.png' width='924' />
 
 To trigger the first computation, click on the 'Refresh' button in the top-right corner of the View. This step is only necessary for the very first computation. Any subsequent resource change in the workspace will trigger an incremental computation automatically.
 

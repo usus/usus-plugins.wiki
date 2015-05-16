@@ -10,6 +10,6 @@ Make sure you have it in some corner of the screen and constantly visible.
 
 # What does it look like? #
 
-![http://projectusus.googlecode.com/svn/wiki/img/yellowcount_clean.png](http://projectusus.googlecode.com/svn/wiki/img/yellowcount_clean.png)
-![http://projectusus.googlecode.com/svn/wiki/img/yellowcount_cool.png](http://projectusus.googlecode.com/svn/wiki/img/yellowcount_cool.png)
-![http://projectusus.googlecode.com/svn/wiki/img/yellowcount_deep.png](http://projectusus.googlecode.com/svn/wiki/img/yellowcount_deep.png)
+![https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/yellowcount_clean.png](https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/yellowcount_clean.png)
+![https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/yellowcount_cool.png](https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/yellowcount_cool.png)
+![https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/yellowcount_deep.png](https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/yellowcount_deep.png)

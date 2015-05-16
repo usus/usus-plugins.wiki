@@ -15,7 +15,7 @@ The required features "SWTChart" and "JFeet" are installed automatically, even i
 
 A picture is worth a thousand words:
 
-![![](http://projectusus.googlecode.com/svn/wiki/img/updateManager_small.png)](http://projectusus.googlecode.com/svn/wiki/img/updateManager.png)
+![![](https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/updateManager_small.png)](https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/updateManager.png)
 
 
 # Requirements #

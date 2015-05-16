@@ -16,4 +16,4 @@ To use it, go to the Package Explorer and select
 
 # What does it look like? #
 
-![http://projectusus.googlecode.com/svn/wiki/img/promo/alltestssuite.png](http://projectusus.googlecode.com/svn/wiki/img/promo/alltestssuite.png)
+![https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/promo/alltestssuite.png](https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/promo/alltestssuite.png)
