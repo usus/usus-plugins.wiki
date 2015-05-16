@@ -1,4 +1,4 @@
-![ususatwork](https://cloud.githubusercontent.com/assets/214207/7666081/046445da-fbd6-11e4-9af8-8ae39795a5a3.jpg)
+![](https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/ususAtWork.jpg)
 
 <b><a href='http://leiffrenzel.de'>Leif Frenzel</a></b>
 is a developer and agile development coach at <a href='http://andrena.de'>andrena objects</a>, a software company in Karlsruhe, Germany.<br>
