@@ -1,4 +1,4 @@
-# Quick Installation #
+## Quick Installation #
 
 ### 1. Add the Update Site ###
 
