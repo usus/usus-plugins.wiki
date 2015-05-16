@@ -8,12 +8,12 @@ The goal of this project is to provide Eclipse Plug-Ins that help to integrate c
 
 Read more about the [[Features]] (with Screenshots), complete [[Articles]] (in German), or simply **[[download and install|InstallationInstructions]]**.
 
-<img width="310" src="https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/promo/cockpit-promo.png">
-<img width="310" src="https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/promo/hotspots-promo.png">
-<img width="310" src="https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/promo/class-graph-promo.png">
-<img width="310" src="https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/promo/presenter-promo.png">
-<img width="310" src="https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/promo/alltestssuite-promo.png">
-<img width="310" src="https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/promo/copy-project-settings-promo.png">
+<a href="https://github.com/usus/usus-plugins/wiki/CodeProportions"><img width="310" src="https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/promo/cockpit-promo.png"></a>
+<a href="https://github.com/usus/usus-plugins/wiki/CodeProportions"><img width="310" src="https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/promo/hotspots-promo.png"></a>
+<a href="https://github.com/usus/usus-plugins/wiki/DependencyGraph"><img width="310" src="https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/promo/class-graph-promo.png"></a>
+<a href="https://github.com/usus/usus-plugins/wiki/CodeProportions"><img width="310" src="https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/promo/presenter-promo.png"></a>
+<a href="https://github.com/usus/usus-plugins/wiki/AutomaticTestSuites"><img width="310" src="https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/promo/alltestssuite-promo.png"></a>
+<a href="https://github.com/usus/usus-plugins/wiki/ProjectSettings"><img width="310" src="https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/promo/copy-project-settings-promo.png"></a>
 
 ## Further Information ##
 
