@@ -1,12 +1,15 @@
-## Usus <font color='gray'>[ˈuːzʊs]</font> ##
+## Usus <font color='gray'>[ˈuːzʊs]</font>
 
 Common coding and design practices in software projects are a good thing. To support them, there is a number of helpful tools around, such as static code analyzers, test coverage tools, code formatters and so on.
 
 The goal of this project is to provide Eclipse Plug-Ins that help to integrate common compiler and formatter settings in the Eclipse workspace, support [Checkstyle](http://eclipse-cs.sourceforge.net/), [EclEmma](http://www.eclemma.org/) and other tools, and apply some OO design metrics to analyse weak spots in the code. These settings, tool configurations and metrics reflect the 'usus' (common practice) in projects we've worked in and have proven useful; we want to integrate them in order to have them handy all the time.
 
-## Installation ##
+## Installation
 
 Read more about the *Features* (below), complete *[[Articles]]* (in German), or simply **[[download and install|InstallationInstructions]]**.
+<a href='http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=1089' title='Drag to your running Eclipse workspace to install Project Usus'><img src='https://marketplace.eclipse.org/sites/all/themes/solstice/_themes/solstice_marketplace/public/images/btn-install.png' alt='Drag to your running Eclipse workspace to install Project Usus' /></a>
+
+## Features
 
 <a href="https://github.com/usus/usus-plugins/wiki/CodeProportions"><img width="310" src="https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/promo/cockpit-promo.png"></a>
 <a href="https://github.com/usus/usus-plugins/wiki/CodeProportions"><img width="310" src="https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/promo/hotspots-promo.png"></a>
@@ -25,8 +28,6 @@ Feel free to ask either at our [Google Group](https://groups.google.com/forum/#!
 
 
 ---
-
-<a href='http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=1089' title='Drag to your running Eclipse workspace to install Project Usus'><img src='https://marketplace.eclipse.org/sites/all/themes/solstice/_themes/solstice_marketplace/public/images/btn-install.png' alt='Drag to your running Eclipse workspace to install Project Usus' /></a>
 
 <p>YourKit is kindly supporting open source projects with its full-featured Java Profiler.<br>
 YourKit, LLC is the creator of innovative and intelligent tools for profiling<br>
