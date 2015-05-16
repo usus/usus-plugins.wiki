@@ -8,9 +8,9 @@ The goal of this project is to provide Eclipse Plug-Ins that help to integrate c
 
 Read more about the [[Features]] (with Screenshots), complete [[Articles]] (in German), or simply **[[download and install|InstallationInstructions]]**.
 
-<img width="640" src="https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/promo/cockpit-promo-small.png">
-<img width="640" src="https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/promo/cockpit-promo-small.png">
-<img width="640" src="https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/promo/cockpit-promo-small.png">
+<img width="310" src="https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/promo/cockpit-promo.png">
+<img width="310" src="https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/promo/cockpit-promo.png">
+<img width="640" src="https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/promo/cockpit-promo.png">
 
 ![![](https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/promo/cockpit-promo-small.png)](https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/promo/cockpit-promo.png)
 ![![](https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/promo/hotspots-promo-small.png)](https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/promo/hotspots-promo.png)
