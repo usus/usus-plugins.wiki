@@ -6,7 +6,7 @@ The goal of this project is to provide Eclipse Plug-Ins that help to integrate c
 
 ## Installation ##
 
-Read more about the [Features](Features.md) (with Screenshots), complete [Articles](Articles.md) (in German), or simply **[download and install](InstallationInstructions.md)**.
+Read more about the [[Features]] (with Screenshots), complete [[Articles]] (in German), or simply **[[download and install|InstallationInstructions]]**.
 
 ![![](https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/promo/cockpit-promo-small.png)](https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/promo/cockpit-promo.png)
 ![![](https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/promo/hotspots-promo-small.png)](https://raw.githubusercontent.com/wiki/usus/usus-plugins/img/promo/hotspots-promo.png)
@@ -17,7 +17,7 @@ Read more about the [Features](Features.md) (with Screenshots), complete [Articl
 
 ## Further Information ##
 
-If you want to stay in contact with Project Usus, you can follow it on Twitter at http://twitter.com/projectusus . We will post all releases as well as other information related to Usus.
+If you want to stay in contact with Project Usus, you can follow it on [Twitter](http://twitter.com/projectusus). We will post all releases as well as other information related to Usus.
 
 ## Problems or Questions? ##
 
@@ -25,19 +25,10 @@ Feel free to ask either at our [Google Group](https://groups.google.com/forum/#!
 
 <a href='http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=1089' title='Drag to your running Eclipse workspace to install Project Usus'><img src='https://marketplace.eclipse.org/sites/all/themes/solstice/_themes/solstice_marketplace/public/images/btn-install.png' alt='Drag to your running Eclipse workspace to install Project Usus' /></a>
 
-<table border='0'>
-<tr>
-<td width='40%'>
-YourKit is kindly supporting open source projects with its full-featured Java Profiler.<br>
+<p>YourKit is kindly supporting open source projects with its full-featured Java Profiler.<br>
 YourKit, LLC is the creator of innovative and intelligent tools for profiling<br>
 Java and .NET applications. Take a look at YourKit's leading software products:<br>
 <a href='http://www.yourkit.com/java/profiler/index.jsp'>YourKit Java Profiler</a> and<br>
-<a href='http://www.yourkit.com/.net/profiler/index.jsp'>YourKit .NET Profiler</a>.<br>
-</td>
-<td width='10%'>
-</td>
-<td>
-<a href='https://projectusus.ci.cloudbees.com'><img src='http://web-static-cloudfront.s3.amazonaws.com/images/badges/BuiltOnDEV.png' /></a>
-</td>
-</tr>
-</table>
+<a href='http://www.yourkit.com/.net/profiler/index.jsp'>YourKit .NET Profiler</a>.</p>
+
+<p><a href='https://projectusus.ci.cloudbees.com'><img src='http://web-static-cloudfront.s3.amazonaws.com/images/badges/BuiltOnDEV.png' /></a></p>
