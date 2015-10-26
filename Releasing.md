@@ -28,7 +28,7 @@
 ### Prepare for next release
 1. Decide which version number the next release should have.  
    Normally, this is simply done by incrementing the last part of the version number by one.
-1. Go back to `org.projectusus.updatesite` and run `mvn org.eclipse.tycho:tycho-versions-plugin:set-version -Dtycho.mode=maven -DnewVersion=A.B.D-SNAPSHOT` (replace `A.B.D` with the number of the next version you are going to work on).
+1. Go back to the root folder and run `mvn org.eclipse.tycho:tycho-versions-plugin:set-version -Dtycho.mode=maven -DnewVersion=A.B.D-SNAPSHOT` (replace `A.B.D` with the number of the next version you are going to work on).
 1. Commit and push the changed files to GitHub: `git commit -a -m "Release A.B.C"; git push origin master` 
 
 ### Spread the word
