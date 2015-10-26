@@ -20,7 +20,7 @@
 
 ### Ship release-only update site
 
-1. Go to `org.projectusus.updatesite-latest` and run `mvn clean install`. This will create a ZIP called `org.projectusus.updatesite-latest-0.7.5-SNAPSHOT.zip` in the target folder.
+1. Go to `org.projectusus.updatesite-latest` and run `mvn clean install`. This will create a ZIP called `org.projectusus.updatesite-latest-A.B.C-SNAPSHOT.zip` in the target folder.
 1. Rename the file to `org.projectusus.updatesite-latest-A.B.C.zip` (replace `A.B.C` with the real version number).
 1. Create a new [release on GitHub](https://github.com/usus/usus-plugins/releases) for the previously created tag.
 1. Upload `org.projectusus.updatesite-latest-A.B.C.zip`.
