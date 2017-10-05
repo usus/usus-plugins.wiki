@@ -8,7 +8,7 @@ The goal of this project is to provide Eclipse Plug-Ins that help to integrate c
 
 Read more about the *Features* (below), complete *[[Articles]]* (in German), or simply **[[download and install|InstallationInstructions]]**.
 
-<a href='http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=1089' title='Drag to your running Eclipse workspace to install Project Usus'><img src='https://marketplace.eclipse.org/sites/all/themes/solstice/_themes/solstice_marketplace/public/images/btn-install.png' alt='Drag to your running Eclipse workspace to install Project Usus' /></a>
+[![Drag to your running Eclipse* workspace. *Requires Eclipse Marketplace Client](https://marketplace.eclipse.org/sites/all/themes/solstice/public/images/marketplace/btn-install.png)](http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=1089 "Drag to your running Eclipse* workspace. *Requires Eclipse Marketplace Client")
 
 ## Features
 
