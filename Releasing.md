@@ -11,7 +11,7 @@
 1. Check and complete the Release Notes (in `org.projectusus.documentation/Release Notes`). Commit & push.
 1. Determine the version number to release.  
    You can look at the parent POM if you are unsure. If it says `0.7.3-SNAPSHOT` the version number will most likely be `0.7.3`.  
-   If you are not content with this version, just update any occurrence of `0.7.3-SNAPSHOT` and `0.7.3.qualifier` with your desired version (e.g. `1.0.0-SNAPSHOT`/`1.0.0.qualifier`)
+   If you are not content with this version, first update the SNAPSHOT version using `mvn org.eclipse.tycho:tycho-versions-plugin:set-version -Dtycho.mode=maven -DnewVersion=A.B.C-SNAPSHOT` (where `A.B.C` could be `1.0.0`)
 1. Create and push a git tag for the version, name it `vA.B.C` (replace `A.B.C` with the real version number): 
    `git tag -a vA.B.C -m "tag vA.B.C"`
 
