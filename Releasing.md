@@ -1,6 +1,8 @@
 ## Prerequisites
 - Maven 3
 - Git
+- GitHub account with owner rights on this project
+- GitHub personal access token (privileges public_repo, repo:status, repo_deployment, user:email) configured in Maven's settings.xml, cf. https://github.com/github/maven-plugins
 
 ## Steps
 
